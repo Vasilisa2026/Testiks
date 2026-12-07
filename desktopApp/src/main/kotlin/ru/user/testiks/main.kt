@@ -7,6 +7,10 @@ fun V(){
     println("One day")
 }
 
+fun B(){
+    println("бебебе")
+}
+
 fun D(){
     println("we did that")
 }
